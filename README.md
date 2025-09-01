@@ -1,7 +1,7 @@
 # Kasper - PSD to HTML/CSS Conversion
 
 ## Demo
-https://brahimdjelid.github.io/html_and_css_template2/
+https://brahimdjelid.github.io/kasper-template/
 
 ## Technical Implementation
 
