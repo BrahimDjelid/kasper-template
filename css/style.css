@@ -157,10 +157,6 @@ header nav ul {
     left: 0;
     width: 100%;
     background-color: rgb(0 0 0 / 50%);
-
-    header nav ul li a {
-      padding: 15px !important;
-    }
   }
 }
 
@@ -431,9 +427,12 @@ header nav .form i {
 
 .portfolio .shuffle ul li {
   padding: 10px;
+  cursor: pointer;
 }
 
-.portfolio .shuffle ul .active {
+
+.portfolio .shuffle ul .active,
+.portfolio .shuffle ul li:hover {
   background-color: var(--main-color);
   color: white;
 }
@@ -453,13 +452,13 @@ header nav .form i {
   bottom: 0; /* Shows caption on hover */
 }
 
-.portfolio .images-container .box img:hover {
-  transform: rotate(3deg) scale(1.1);
-}
-
 .portfolio .images-container .box img {
   max-width: 100%;
   transition: var(--transition-duration);
+}
+
+.portfolio .images-container .box:hover img {
+  transform: rotate(3deg) scale(1.1);
 }
 
 @media (min-width: 768px) {
@@ -627,7 +626,6 @@ header nav .form i {
 }
 
 .stats .container .box i {
-  border-radius: 50%;
   background-color: black;
   width: 40px;
   height: 40px;
@@ -868,12 +866,17 @@ header nav .form i {
 }
 
 .pricing .plans .plan .foot a {
-  display: block;
-  border: 1px solid var(--main-color);
-  padding: 20px 20px;
-  text-decoration: none;
-  width: fit-content;
-  margin: 30px auto;
+    display: block;
+    background-color: var(--main-color);
+    padding: 15px 10px;
+    text-decoration: none;
+    width: fit-content;
+    margin: 30px auto;
+    color: white;
+}
+
+.pricing .plans .plan .foot a:hover{
+  background-color: #0ba9cc;
 }
 
 .pricing .contact-text {
